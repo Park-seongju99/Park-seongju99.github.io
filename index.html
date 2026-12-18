@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101916">
+  <meta name="description" content="박성주의 인프라 보안 포트폴리오. 개발 경험을 바탕으로 인프라와 보안을 학습하며 Blue Team Quest의 구축·검증·문제 해결 과정을 기록합니다.">
+  <meta property="og:title" content="박성주 | Infrastructure & Security">
+  <meta property="og:description" content="구축하고, 검증하고, 기록합니다. 개발 경험에서 시작하는 인프라 보안 포트폴리오.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://park-seongju99.github.io/">
+  <title>박성주 | Infrastructure &amp; Security</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101916'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='sans-serif' font-size='34' font-weight='700' fill='%23c2f970'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="박성주 포트폴리오 첫 화면"><span class="brand-mark" aria-hidden="true">P<span>.</span></span><span>SEONGJU PARK</span></a>
+      <nav aria-label="주요 메뉴">
+        <a href="#about">소개</a>
+        <a href="#quest">프로젝트</a>
+        <a href="#journal">기록</a>
+      </nav>
+      <a class="header-github" href="https://github.com/Park-seongju99">GitHub</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> INFRASTRUCTURE &amp; SECURITY</p>
+        <h1 id="hero-title">구축하고,<br>검증하고,<br><span>기록합니다.</span></h1>
+        <p class="hero-intro"><strong>안녕하세요, 박성주입니다.</strong><br>개발 경험을 바탕으로 인프라와 보안을 공부합니다.<br class="desktop-break"> 직접 만들고 확인한 과정을 이곳에 남깁니다.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#quest">프로젝트 살펴보기</a>
+          <a class="button button-secondary" href="#about">나의 이야기</a>
+        </div>
+        <p class="hero-footnote">DEVELOPMENT EXPERIENCE <span aria-hidden="true">/</span> SECURITY IN PROGRESS</p>
+      </div>
+
+      <div class="lab-visual" aria-labelledby="lab-title">
+        <div class="visual-heading"><span class="mono">BLUE TEAM QUEST</span><span class="tag">구축 계획</span></div>
+        <h2 id="lab-title">내가 만든 서비스를,<br>내가 만든 시스템으로.</h2>
+        <div class="lab-stack">
+          <div class="lab-node"><span class="node-icon" aria-hidden="true">&lt;/&gt;</span><div><strong>웹 애플리케이션</strong><span>로그인 · 게시판 · 실습용 취약점</span></div><span class="node-label">BUILD</span></div>
+          <div class="connector" aria-hidden="true"><span></span>요청과 로그인 기록</div>
+          <div class="lab-node"><span class="node-icon" aria-hidden="true">{ }</span><div><strong>로그 수집 · 분석</strong><span>수집 에이전트 · 탐지 규칙</span></div><span class="node-label">OBSERVE</span></div>
+          <div class="connector" aria-hidden="true"><span></span>이상 징후와 탐지 결과</div>
+          <div class="lab-node"><span class="node-icon" aria-hidden="true">[ ! ]</span><div><strong>탐지 · 자동 대응</strong><span>이상 탐지 모델 · 대응 플레이북</span></div><span class="node-label">DEFEND</span></div>
+        </div>
+        <div class="visual-footer"><span class="status-dot" aria-hidden="true"></span><span>현재: 포트폴리오 및 실습 환경 준비 단계</span></div>
+      </div>
+    </section>
+
+    <div class="principles-strip"><div class="container principles-inner"><span>이해할 수 있는 코드</span><span>근거가 있는 검증</span><span>다시 실행할 수 있는 기록</span></div></div>
+
+    <section class="section container about-section" id="about" aria-labelledby="about-title">
+      <div class="section-intro"><p class="eyebrow">ABOUT ME</p><h2 id="about-title">기능을 만드는 경험에서<br>서비스를 지키는 경험으로.</h2></div>
+      <div class="about-body">
+        <p class="lead">Java와 SQL 기반 ERP 개발을 약 3년 경험했습니다. 이제는 애플리케이션이 동작하는 기반과 그 기반을 안전하게 운영하는 방법으로 관심을 넓히고 있습니다.</p>
+        <p>리눅스, 네트워크, 가상화 환경을 직접 다루며 서비스가 연결되는 과정을 익히고 있습니다. 보안 솔루션 구축·기술지원과 인프라 엔지니어를 목표로, 문제를 발견했을 때 원인을 좁히고 해결 결과를 설명하는 역량을 쌓고자 합니다.</p>
+        <div class="about-note"><span class="mono">MY APPROACH</span><p>AI의 답변도 직접 확인합니다.<br>오류 메시지와 로그를 근거로 원인을 찾고,<br>해결 과정을 다음에 다시 쓸 수 있게 남깁니다.</p></div>
+      </div>
+    </section>
+
+    <section class="section container skills-section" aria-labelledby="skills-title">
+      <div class="section-top"><div><p class="eyebrow">LEARNING FOCUS</p><h2 id="skills-title">지금, 집중하는 것들</h2></div><p class="section-aside">실습을 통해 이해를 넓혀 가고 있습니다.</p></div>
+      <div class="focus-grid">
+        <article class="focus-item"><div class="focus-symbol" aria-hidden="true">$_</div><h3>Linux &amp; Infrastructure</h3><p>리눅스 서버, 서비스 운영, 가상화와 컨테이너의 동작 구조를 익힙니다.</p><ul class="chips" aria-label="관련 학습 기술"><li>Linux</li><li>VMware</li><li>Docker</li></ul></article>
+        <article class="focus-item"><div class="focus-symbol" aria-hidden="true">[::]</div><h3>Network &amp; Security</h3><p>통신 흐름을 따라가며 네트워크 구성과 보안 정책이 서비스에 미치는 영향을 확인합니다.</p><ul class="chips" aria-label="관련 학습 기술"><li>TCP/IP</li><li>Firewall</li><li>VPN</li></ul></article>
+        <article class="focus-item"><div class="focus-symbol" aria-hidden="true">{+}</div><h3>Development &amp; Automation</h3><p>개발 경험을 활용해 로그 처리와 반복 작업을 코드로 구현하는 방법을 학습합니다.</p><ul class="chips" aria-label="관련 학습 기술"><li>Python</li><li>Java</li><li>SQL</li></ul></article>
+      </div>
+    </section>
+
+    <section class="quest-section" id="quest" aria-labelledby="quest-title">
+      <div class="container">
+        <div class="quest-top"><div><p class="eyebrow">FEATURED PROJECT</p><h2 id="quest-title">Blue Team Quest<span class="title-dot">.</span></h2></div><span class="project-status">진행 상태 · 기반 준비 중</span></div>
+        <div class="quest-summary"><p class="quest-lead">서비스를 만들고, 공격 흔적을 수집하고,<br>탐지에서 대응까지 연결하는 13주.</p><p>개인 PC의 격리된 랩에서 웹앱과 보안 시스템을 직접 개발하는 학습 프로젝트입니다. AI와 함께 구현하되, 제안이 틀린 지점과 이를 검증·해결한 과정을 핵심 결과물로 기록합니다.</p></div>
+        <div class="project-meta"><div><span>기간</span><strong>2026.12.07 — 2027.03.05</strong></div><div><span>실습 장소</span><strong>개인 PC · 격리된 로컬 랩</strong></div><div><span>공개 결과물</span><strong>포트폴리오 · 검증 과정 · 문제 해결 기록</strong></div></div>
+
+        <div class="roadmap-heading"><h3>단계별 구축 계획</h3><p>각 항목을 눌러 목표를 확인할 수 있습니다.</p></div>
+        <div class="roadmap">
+          <details class="phase" open><summary><span class="phase-week">1주</span><span class="phase-name">실습 랩 &amp; 포트폴리오</span><span class="phase-state current">준비 중</span></summary><div class="phase-body"><p>GitHub 코드·포트폴리오 저장소를 준비하고, 자기소개 페이지와 Ubuntu 실습 환경을 구성합니다. 랩 구성도와 재구축 방법을 기록합니다.</p><p class="phase-evidence">확인된 결과: 저장소 2개 생성 및 연결 완료. 실습 환경 구축과 재구축 검증은 진행 예정입니다.</p></div></details>
+          <details class="phase"><summary><span class="phase-week">2–4주</span><span class="phase-name">공격 대상 웹앱</span><span class="phase-state">예정</span></summary><div class="phase-body"><p>로그인·게시판을 구현하고 실습용 취약점과 플래그를 추가합니다. 요청·로그인 실패를 기록하고, 취약·안전 모드에서 같은 공격의 결과를 비교합니다.</p></div></details>
+          <details class="phase"><summary><span class="phase-week">5–8주</span><span class="phase-name">로그 수집 &amp; SIEM</span><span class="phase-state">예정</span></summary><div class="phase-body"><p>수집 에이전트, 수집 서버, 탐지 규칙, 대시보드를 직접 구현합니다. 웹앱에서 발생한 이벤트를 수집하고 규칙에 따라 탐지하는 흐름을 만듭니다.</p></div></details>
+          <details class="phase"><summary><span class="phase-week">9–10주</span><span class="phase-name">머신러닝 이상 탐지</span><span class="phase-state">예정</span></summary><div class="phase-body"><p>실습 로그를 바탕으로 데이터셋과 이상 탐지 모델을 만들고 SIEM에 연결합니다. 탐지 결과와 오탐 사례를 확인하며 한계를 기록합니다.</p></div></details>
+          <details class="phase"><summary><span class="phase-week">11–12주</span><span class="phase-name">자동 대응 &amp; SOAR</span><span class="phase-state">예정</span></summary><div class="phase-body"><p>탐지 결과에 따라 실행할 대응 플레이북과 사례 관리 기능을 구현합니다. 로컬 랩에서 대응 전후의 결과를 확인합니다.</p></div></details>
+          <details class="phase"><summary><span class="phase-week">13주</span><span class="phase-name">통합 검증 &amp; 포트폴리오</span><span class="phase-state">예정</span></summary><div class="phase-body"><p>웹앱·수집·탐지·대응의 전체 흐름을 검증하고 아키텍처, 실행 방법, 문제 해결 사례를 정리합니다. 공개 가능한 자료를 검토한 뒤 포트폴리오에 반영합니다.</p></div></details>
+        </div>
+        <div class="security-purpose"><span class="mono">WHY SECURITY</span><p>서비스가 계속 동작하려면,<br>문제를 알아차리고 대응할 수 있어야 합니다.</p><span class="purpose-detail">공격과 방어의 차이를 실제 로그와 검증 결과로 설명하는 것이 이 프로젝트의 목표입니다.</span></div>
+      </div>
+    </section>
+
+    <section class="section container journal-section" id="journal" aria-labelledby="journal-title">
+      <div class="section-top"><div><p class="eyebrow">LEARNING JOURNAL</p><h2 id="journal-title">막힌 순간도, 기록의 일부.</h2></div><span class="journal-label">문제 해결 기록 · 주 2건 이상 목표</span></div>
+      <div class="journal-layout"><div class="journal-copy"><p class="lead">AI가 제안한 방법이 왜 동작하지 않았는지,<br>어떤 근거로 고쳤는지 기록합니다.</p><p>실제 오류와 검증 결과가 생기면 이곳에 사례를 추가합니다. 현재는 첫 기록을 준비하고 있습니다.</p></div><div class="journal-template"><h3>한 건의 기록에 담을 내용</h3><ul><li><strong>상황과 요청</strong><span>목표 · 사용한 AI · 실제 프롬프트</span></li><li><strong>오류를 발견한 근거</strong><span>오류 메시지 · 실행 결과 · 공식 문서</span></li><li><strong>원인과 해결 과정</strong><span>실패한 시도 · 수정 내용 · 재검증</span></li><li><strong>다음에 적용할 점</strong><span>새롭게 이해한 내용 · 확인할 기준</span></li></ul></div></div>
+    </section>
+
+    <section class="container closing" aria-labelledby="closing-title"><div><p class="eyebrow">KEEP BUILDING. KEEP VERIFYING.</p><h2 id="closing-title">한 번의 성공보다,<br>설명할 수 있는 경험을 쌓습니다.</h2></div><a class="button button-primary" href="https://github.com/Park-seongju99">GitHub 프로필 보기</a></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p><strong>박성주</strong><span>Infrastructure &amp; Security Portfolio</span></p><p class="footer-note">이 사이트는 프로젝트 소개용 정적 페이지입니다.<br>취약 웹앱과 공격 실습은 개인 PC의 격리된 랩에서만 실행합니다.</p><a href="#home">맨 위로</a></div></footer>
+</body>
+</html>
